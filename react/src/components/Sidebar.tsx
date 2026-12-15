@@ -17,6 +17,7 @@ import {
   Laptop,
   PanelLeftClose,
   PanelLeftOpen,
+  ShieldCheck,
   Ticket,
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
@@ -37,6 +38,7 @@ const PRIMARY_ITEMS: PrimaryNavItem[] = [
   { to: 'handover', label: 'Handover', icon: Handshake },
   { to: 'knowledge', label: 'Knowledge', icon: BookOpen },
   { to: 'asset-history', label: 'Asset history', icon: History },
+  { to: 'warranty-report', label: 'Warranty report', icon: ShieldCheck },
 ];
 
 export interface SidebarProps {
