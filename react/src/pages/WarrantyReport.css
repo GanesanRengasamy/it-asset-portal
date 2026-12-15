@@ -1,0 +1,107 @@
+.warranty-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sf-space-4);
+  padding: var(--sf-space-4) var(--app-content-inset-inline);
+}
+
+.warranty-tiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--sf-space-4);
+}
+
+.warranty-tile {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sf-space-1);
+  padding: var(--sf-space-4);
+  text-align: left;
+  font: inherit;
+  color: var(--sf-color-slate-900);
+  background: var(--sf-color-white);
+  border: 1px solid var(--sf-color-slate-200);
+  border-left-width: 4px;
+  border-radius: var(--sf-radius-md);
+}
+
+button.warranty-tile {
+  cursor: pointer;
+}
+
+button.warranty-tile:hover,
+button.warranty-tile:focus-visible {
+  background: var(--sf-color-slate-50);
+}
+
+.warranty-tile--danger {
+  border-left-color: var(--sf-color-red-600);
+}
+
+.warranty-tile--warning {
+  border-left-color: var(--sf-color-amber-600);
+}
+
+.warranty-tile--success {
+  border-left-color: var(--sf-color-green-600);
+}
+
+.warranty-tile__label {
+  font-size: 0.8125rem;
+  color: var(--sf-color-slate-500);
+}
+
+.warranty-tile__value {
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.warranty-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sf-space-4);
+  align-items: flex-end;
+}
+
+.warranty-filter__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sf-space-1);
+  font-size: 0.8125rem;
+  color: var(--sf-color-slate-700);
+}
+
+.warranty-filter__field select,
+.warranty-filter__field input {
+  min-height: 36px;
+  padding: 0 var(--sf-space-3);
+  font: inherit;
+  border: 1px solid var(--sf-color-slate-300);
+  border-radius: var(--sf-radius-sm);
+}
+
+.warranty-error {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: var(--sf-color-red-600);
+}
+
+.warranty-asset-cell {
+  display: flex;
+  flex-direction: column;
+}
+
+.warranty-asset-cell__title {
+  font-weight: 600;
+}
+
+.warranty-asset-cell__sub {
+  font-size: 0.75rem;
+  color: var(--sf-color-slate-500);
+}
+
+@media (max-width: 768px) {
+  .warranty-tiles {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

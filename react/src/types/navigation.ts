@@ -28,6 +28,7 @@ export const ROUTE_BREADCRUMBS: Record<string, BreadcrumbTrail> = {
   '/': [{ label: 'Home', to: '/' }, { label: 'Dashboard' }],
   '/assets': [{ label: 'Home', to: '/' }, { label: 'Assets' }],
   '/asset-history': [{ label: 'Home', to: '/' }, { label: 'Asset history' }],
+  '/warranty-report': [{ label: 'Home', to: '/' }, { label: 'Warranty report' }],
   '/requests': [{ label: 'Home', to: '/' }, { label: 'Requests' }],
   '/knowledge': [{ label: 'Home', to: '/' }, { label: 'Knowledge' }],
   '/handover': [
